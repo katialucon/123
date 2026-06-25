@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katia Lucon — Carosello Regali</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', sans-serif; background: #e2e8f0; }
+  .slide {
+    width: 1080px;
+    height: 1350px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    page-break-after: always;
+  }
+  .slide-left {
+    width: 560px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 56px 52px 80px;
+    flex-shrink: 0;
+    z-index: 2;
+  }
+  .slide-right {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background: #BFDBFE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .photo-icon { opacity: 0.4; }
+  .photo-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+    opacity: 0.5;
+  }
+  .divider {
+    width: 5px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 560px;
+    z-index: 3;
+    background: rgba(255,255,255,0.15);
+  }
+  .tag {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .heading {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+    margin-bottom: 28px;
+  }
+  .body-text {
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+  .handle-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .handle {
+    font-size: 22px;
+    font-weight: 500;
+  }
+  .note-card {
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-top: 28px;
+    border-left: 5px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.12);
+  }
+  .note-card p {
+    font-size: 24px;
+    line-height: 1.55;
+  }
+  .highlight-box {
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-top: 28px;
+    border-left: 5px solid #2563EB;
+    background: #DBEAFE;
+  }
+  .highlight-box p {
+    font-size: 24px;
+    color: #1E3A5F;
+    line-height: 1.55;
+  }
+  .pill {
+    display: inline-block;
+    padding: 18px 36px;
+    border-radius: 50px;
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 28px;
+  }
+  .progress-wrap {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 560px;
+    padding: 20px 52px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .progress-track {
+    flex: 1;
+    height: 5px;
+    border-radius: 3px;
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 3px;
+  }
+  .progress-label {
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .idea-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 22px 24px;
+    border: 2px solid #BFDBFE;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 16px;
+  }
+  .idea-emoji { font-size: 36px; flex-shrink: 0; }
+  .idea-title { font-size: 24px; font-weight: 600; color: #1E3A5F; margin-bottom: 4px; }
+  .idea-price { font-size: 20px; color: #64748B; }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 — HOOK -->
+<div class="slide" style="background:#F0F6FF;" data-document-role="page" data-label="Slide 1 — Hook">
+  <div class="slide-left">
+    <div class="handle-bar">
+      <div class="avatar" style="background:#2563EB;color:#fff;">KL</div>
+      <span class="handle" style="color:#1E3A5F;">@katialucon</span>
+    </div>
+    <span class="tag" style="color:#2563EB;">regali · idee</span>
+    <h1 class="heading" style="font-size:72px;color:#0F172A;">Il regalo più bello non si compra.<br>Si fa.</h1>
+    <p class="body-text" style="color:#334155;">Senza budget enorme. Senza ore di lavoro. Solo con un po' di cura.</p>
+    <div class="pill" style="background:#2563EB;color:#fff;">Scorri →</div>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(0,0,0,0.08);">
+        <div class="progress-fill" style="width:14.3%;background:#2563EB;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(0,0,0,0.3);">1/7</span>
+    </div>
+  </div>
+  <div class="divider"></div>
+  <div class="slide-right" style="background:#DBEAFE;">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:#2563EB;">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+<!-- SLIDE 2 — PROBLEMA -->
+<div class="slide" style="background:#1E3A5F;" data-document-role="page" data-label="Slide 2 — Problema">
+  <div class="slide-left">
+    <div class="handle-bar">
+      <div class="avatar" style="background:rgba(255,255,255,0.15);color:#fff;">KL</div>
+      <span class="handle" style="color:rgba(255,255,255,0.65);">@katialucon</span>
+    </div>
+    <span class="tag" style="color:#93C5FD;">il problema</span>
+    <h2 class="heading" style="font-size:64px;color:#fff;">Compriamo cose. Regaliamo indifferenza.</h2>
+    <p class="body-text" style="color:rgba(255,255,255,0.75);">Il 73% delle persone ha ricevuto almeno un regalo che non ha mai usato.</p>
+    <div class="note-card">
+      <p style="color:rgba(255,255,255,0.9);">Non è colpa del budget. È il pensiero che manca.</p>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(255,255,255,0.12);">
+        <div class="progress-fill" style="width:28.6%;background:#fff;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(255,255,255,0.35);">2/7</span>
+    </div>
+  </div>
+  <div class="divider" style="background:rgba(255,255,255,0.08);"></div>
+  <div class="slide-right" style="background:#0F2744;">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:#60A5FA;">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+<!-- SLIDE 3 — VERITÀ 1 -->
+<div class="slide" style="background:#F0F6FF;" data-document-role="page" data-label="Slide 3 — Verità 1">
+  <div class="slide-left">
+    <div class="handle-bar">
+      <div class="avatar" style="background:#2563EB;color:#fff;">KL</div>
+      <span class="handle" style="color:#1E3A5F;">@katialucon</span>
+    </div>
+    <span class="tag" style="color:#2563EB;">verità #1</span>
+    <h2 class="heading" style="font-size:60px;color:#0F172A;">"Fatto a mano" non significa ore di lavoro.</h2>
+    <p class="body-text" style="color:#334155;">I regali più amati sono spesso i più semplici da fare.</p>
+    <div class="highlight-box">
+      <p><strong>30 minuti</strong> e meno di <strong>10€</strong>.<br>Vale mille volte di più.</p>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(0,0,0,0.08);">
+        <div class="progress-fill" style="width:42.9%;background:#2563EB;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(0,0,0,0.3);">3/7</span>
+    </div>
+  </div>
+  <div class="divider"></div>
+  <div class="slide-right" style="background:#DBEAFE;">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:#2563EB;">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+<!-- SLIDE 4 — VERITÀ 2 -->
+<div class="slide" style="background:#1E3A5F;" data-document-role="page" data-label="Slide 4 — Verità 2">
+  <div class="slide-left">
+    <div class="handle-bar">
+      <div class="avatar" style="background:rgba(255,255,255,0.15);color:#fff;">KL</div>
+      <span class="handle" style="color:rgba(255,255,255,0.65);">@katialucon</span>
+    </div>
+    <span class="tag" style="color:#93C5FD;">verità #2</span>
+    <h2 class="heading" style="font-size:64px;color:#fff;">La personalizzazione è il vero lusso.</h2>
+    <p class="body-text" style="color:rgba(255,255,255,0.75);">Non quanto spendi. Ma quanto conosci quella persona.</p>
+    <div class="note-card">
+      <p style="color:rgba(255,255,255,0.9);">Il loro colore. Il loro profumo. Il loro nome. Irripetibile.</p>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(255,255,255,0.12);">
+        <div class="progress-fill" style="width:57.2%;background:#fff;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(255,255,255,0.35);">4/7</span>
+    </div>
+  </div>
+  <div class="divider" style="background:rgba(255,255,255,0.08);"></div>
+  <div class="slide-right" style="background:#0F2744;">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:#60A5FA;">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+<!-- SLIDE 5 — VERITÀ 3 -->
+<div class="slide" style="background:#F0F6FF;" data-document-role="page" data-label="Slide 5 — Verità 3">
+  <div class="slide-left">
+    <div class="handle-bar">
+      <div class="avatar" style="background:#2563EB;color:#fff;">KL</div>
+      <span class="handle" style="color:#1E3A5F;">@katialucon</span>
+    </div>
+    <span class="tag" style="color:#2563EB;">verità #3</span>
+    <h2 class="heading" style="font-size:56px;color:#0F172A;">3 idee sotto i 15€</h2>
+    <div style="margin-top:8px;">
+      <div class="idea-card">
+        <span class="idea-emoji">🕯️</span>
+        <div>
+          <div class="idea-title">Candela profumata fai da te</div>
+          <div class="idea-price">Cera di soia + fragranza + barattolo — ~8€</div>
+        </div>
+      </div>
+      <div class="idea-card">
+        <span class="idea-emoji">🌿</span>
+        <div>
+          <div class="idea-title">Kit spezie personalizzato</div>
+          <div class="idea-price">Barattolini + etichette scritte a mano — ~6€</div>
+        </div>
+      </div>
+      <div class="idea-card">
+        <span class="idea-emoji">🍪</span>
+        <div>
+          <div class="idea-title">Mix biscotti in barattolo</div>
+          <div class="idea-price">Ingredienti a strati + ricetta — ~5€</div>
+        </div>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(0,0,0,0.08);">
+        <div class="progress-fill" style="width:71.4%;background:#2563EB;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(0,0,0,0.3);">5/7</span>
+    </div>
+  </div>
+  <div class="divider"></div>
+  <div class="slide-right" style="background:#DBEAFE;">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:#2563EB;">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+<!-- SLIDE 6 — PONTE -->
+<div class="slide" style="background:#1E3A5F;" data-document-role="page" data-label="Slide 6 — Ponte">
+  <div class="slide-left">
+    <div class="handle-bar">
+      <div class="avatar" style="background:rgba(255,255,255,0.15);color:#fff;">KL</div>
+      <span class="handle" style="color:rgba(255,255,255,0.65);">@katialucon</span>
+    </div>
+    <span class="tag" style="color:#93C5FD;">sul mio profilo</span>
+    <h2 class="heading" style="font-size:60px;color:#fff;">Ogni settimana una nuova idea regalo da fare in casa.</h2>
+    <p class="body-text" style="color:rgba(255,255,255,0.75);">Seguimi per non perderne nemmeno una.</p>
+    <div class="note-card">
+      <p style="color:rgba(255,255,255,0.9);">E salva questo post — ci tornerai.</p>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(255,255,255,0.12);">
+        <div class="progress-fill" style="width:85.7%;background:#fff;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(255,255,255,0.35);">6/7</span>
+    </div>
+  </div>
+  <div class="divider" style="background:rgba(255,255,255,0.08);"></div>
+  <div class="slide-right" style="background:#0F2744;">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:#60A5FA;">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+<!-- SLIDE 7 — CTA -->
+<div class="slide" style="background:linear-gradient(165deg,#0F172A 0%,#1E3A5F 50%,#2563EB 100%);" data-document-role="page" data-label="Slide 7 — CTA">
+  <div class="slide-left" style="justify-content:center;">
+    <div class="handle-bar">
+      <div class="avatar" style="background:rgba(255,255,255,0.15);color:#fff;">KL</div>
+      <span class="handle" style="color:rgba(255,255,255,0.65);">@katialucon</span>
+    </div>
+    <div style="font-size:64px;margin-bottom:24px;">🎁</div>
+    <h2 class="heading" style="font-size:56px;color:#fff;">Vuoi altre idee regalo handmade?</h2>
+    <p class="body-text" style="color:rgba(255,255,255,0.85);margin-top:20px;">Scrivi <strong style="color:#93C5FD;">"REGALO"</strong> nei commenti e ti mando subito la mia lista di 10 idee fatte a mano sotto i 20€.</p>
+    <div class="pill" style="background:#fff;color:#1E3A5F;margin-top:32px;">Commenta "REGALO" 👇</div>
+    <p style="font-size:20px;color:rgba(255,255,255,0.4);margin-top:16px;">oppure salva questo post per dopo</p>
+    <div class="progress-wrap">
+      <div class="progress-track" style="background:rgba(255,255,255,0.12);">
+        <div class="progress-fill" style="width:100%;background:#fff;"></div>
+      </div>
+      <span class="progress-label" style="color:rgba(255,255,255,0.35);">7/7</span>
+    </div>
+  </div>
+  <div class="divider" style="background:rgba(255,255,255,0.08);"></div>
+  <div class="slide-right" style="background:rgba(0,0,0,0.3);">
+    <svg class="photo-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="photo-label" style="color:rgba(255,255,255,0.35);">Inserisci<br>la tua foto</span>
+  </div>
+</div>
+
+</body>
+</html>
